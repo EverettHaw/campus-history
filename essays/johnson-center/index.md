@@ -31,11 +31,11 @@ Throughout my research on Johnson Center in the Southwest Center For Research I 
 {% include images/figure.html
   class="johnson-center-old.jpg"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
+  caption="This is Johnson Center at its creation point on the campus of the University of New Mexico [Center for Southwest Research](https://econtent.unm.edu/), collection 22 and box number 1."
   image-path="johnson-center-old.jpg"
 %}
 
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
+The architectural style of Johnson Center began in a traditional style adobe when it was built in 1957. The building featured a roadway and parking lot right in front of it which are feautures we have seen leave now.
 
 ## What Changed
 
