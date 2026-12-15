@@ -61,9 +61,9 @@ Renovation plans" | split: ','
 %}
 
 {% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
+"The image gives us context on what renovations were being discussed and for how much. Center for Southwest Research, collection 22, box number 7.|
+The image gives us context on what renovations were being discussed and for how much. Center for Southwest Research, collection 22, box number 7.|
+Shows what a final floor plan following the renovations wouldlook like. Center for Southwest Research, collection 22, box number 9." | split: '|'
 %}
 
 {% include images/carousel.html
@@ -72,7 +72,6 @@ Replace this caption. Plain text only in carousels, so spell out the source inst
   captions=captions
 %}
 
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
 
 ## Evidence
 
