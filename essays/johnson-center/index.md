@@ -50,7 +50,7 @@ As the student body has grown so has the need to provide a safe space for studen
 
 {% assign images =
 "johnson-renovation-plans.jpg,
-srenovation-plans.jpg,
+renovation-plans.jpg,
 floor-plans.jpg" | split: ','
 %}
 
