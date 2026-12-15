@@ -39,9 +39,9 @@ The architectural style of Johnson Center began in a traditional style adobe whe
 
 ## What Changed
 
-Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
+The building was usd to house the basketball team, but over the years of multiple renovations the building has become a hub for student life. They preserved the original building for the most part through all the renovations to ensure the buildings history stays put. The student body cannot forget what the building has been used for as there are constant reminders scattered throughout including trophy and memorobilia cases. 
 
-This is a good place to connect your specific topic to a larger campus pattern: enrollment growth, architecture, student life, race, gender, labor, protest, public memory, administration, technology, or access.
+As the student body has grown so has the need to provide a safe space for students to stay active in a slew of different ways. Following the addition of the olympic swimming pools, handball courts, weight room, indoor track, and cardio rooms the building became an immediate place for students to flock to. 
 
 <!-- Carousel: use when you have three or more images that belong together but do not
      each need their own paragraph. Images are split on commas, captions on the | character.
@@ -49,9 +49,9 @@ This is a good place to connect your specific topic to a larger campus pattern: 
      the collection name and box number instead of linking. -->
 
 {% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
+"johnson-renovation-plans.jpg,
+srenovation-plans.jpg,
+floor-plans.jpg" | split: ','
 %}
 
 {% assign headers =
