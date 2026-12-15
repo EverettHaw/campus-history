@@ -75,7 +75,7 @@ Shows what a final floor plan following the renovations wouldlook like. Center f
 
 ## Evidence
 
-Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
+
 
 <!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
@@ -84,20 +84,23 @@ Use this section to show readers a document, not just a photograph. Scanned lett
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
+  caption="When looking at this image it helps to give us extra context on te decision for the initial floor plan of the gymnasium. Southwest Center for Research collection 22, box 11."
   image-path="sjohnson-center-floorplan.jpg"
 %}
 
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
+This document helps provide significant context on the initial planning of the building, and floor plan of the gymnasium itself. It shows they were worried speficially about utilizing the gymnasium for multiple purposes including graduations. This shows how significant the use of the space would be for the university as a whole. It does however miss out on including the reasons they chose specific seating arrangments.
 
 ## Why This History Matters
 
-End by returning to the present. How should readers see this campus place, person, organization, object, or event differently after reading your essay? Point to continued use, memory, loss, gaps in the archive, or campus change rather than announcing a conclusion.
+Johnson Center was once used as a gymnasium to house the Lobos basketball team, and was used to bring together the student body in that aspect. Now the building has been tranformed into a multi-use space. The center is used to house a plethora of different facilities to facilitate the student bodys want and need to stay healthy. The Center helps provide a pillar within the university that students utilize to better their day to day campus lives. 
 
 {% capture bibliography %}
-- Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
-- Replace this with your second source.
-- Replace this with your third source.
+- Southwest Center for Research collection 22 box 1
+- Southwest Center for Research collection 22 box 11
+- Southwest Center for Research collection 22 box 20
+- Southwest Center for Research collection 22 box 9
+- Southwest Center for Research collection 22 box 10
+- Southwest Center for Research collection 22 box 7.
 {% endcapture %}
 
 {% include typography/bibliography.html
