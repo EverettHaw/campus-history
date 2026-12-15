@@ -55,9 +55,9 @@ floor-plans.jpg" | split: ','
 %}
 
 {% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
+"Renovation quotes with prices,
+Renovation quotes with prices,
+Renovation plans" | split: ','
 %}
 
 {% assign captions =
