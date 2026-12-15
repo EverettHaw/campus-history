@@ -85,7 +85,7 @@ Shows what a final floor plan following the renovations wouldlook like. Center f
   class="img-center"
   width="55%"
   caption="When looking at this image it helps to give us extra context on te decision for the initial floor plan of the gymnasium. Southwest Center for Research collection 22, box 11."
-  image-path="sjohnson-center-floorplan.jpg"
+  image-path="johnson-center-floorplan.jpg"
 %}
 
 This document helps provide significant context on the initial planning of the building, and floor plan of the gymnasium itself. It shows they were worried speficially about utilizing the gymnasium for multiple purposes including graduations. This shows how significant the use of the space would be for the university as a whole. It does however miss out on including the reasons they chose specific seating arrangments.
