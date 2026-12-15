@@ -16,13 +16,13 @@ layout: essay
 
 Throughout the buildings life span at the University of New Mexico, Johnson Center has had multiple purposes with one overarching purpose that is to unite the student body in athletics. Being founded as a home basketball court gymnasium to now being utilized as a multi-use sporting facility for students and faculty.
 
-Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
+
 
 ## Main Story
 
-Use this section to tell the most important part of the history. Keep paragraphs short enough for online reading. A good paragraph usually develops one idea, source, moment, or change over time.
+Johnson Center first known as Johnson Gymnasium was built to house the University of New Mexico lobos basketball team. As years went along, and the Lobos found their new basketball home at the Pit the outlook of the building changed immediately. The University immediately began working to see how they would be able to make the exisitng building on the heart of campus a focal point of health and wellness. The Center is now home to the original gymnasium,as well as a slew of weight training equipment for every student to utilize. 
 
-Use specific evidence from the archive. Name dates, people, places, decisions, conflicts, renovations, controversies, or missing records when they matter. The goal is not just to list facts. The goal is to explain what those facts reveal about UNM and its history.
+Throughout my research on Johnson Center in the Southwest Center For Research I never found specific reasons as to why they made specific revisions to the gymnasium. Through the piles and piles of boxes I sifted through there was not much talk about why the decisions were being made. Rather I found tons and tons of building code information, building design plans, and monetary quotes for the updates to the building as a whole. 
 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
