@@ -29,7 +29,7 @@ Throughout my research on Johnson Center in the Southwest Center For Research I 
      next to index.md. -->
 
 {% include images/figure.html
-  class="img-center"
+  class="johnson-center-old.jpg"
   width="100%"
   caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
   image-path="sample-archive-photo.jpg"
