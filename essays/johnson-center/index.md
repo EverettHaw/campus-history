@@ -85,7 +85,7 @@ Use this section to show readers a document, not just a photograph. Scanned lett
   class="img-center"
   width="55%"
   caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
-  image-path="sample-primary-source.jpg"
+  image-path="sjohnson-center-floorplan.jpg"
 %}
 
 Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
